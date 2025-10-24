@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { Form } from './form/form';
 import { List } from './list/list';
-import { Tasks } from './services/tasks';
+import { TasksService } from './services/tasks';
 
 @Component({
   selector: 'app-root',
@@ -9,7 +9,7 @@ import { Tasks } from './services/tasks';
   imports: [Form, List],
 })
 export class App {
-  tasks = inject(Tasks);
+  tasks = inject(TasksService);
 
   onAdd(text: string) {
     this.tasks.add(text);

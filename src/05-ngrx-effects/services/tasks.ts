@@ -4,7 +4,7 @@ import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 
 @Injectable({ providedIn: 'root' })
-export class Tasks {
+export class TasksService {
   private http = inject(HttpClient);
   private apiUrl = 'http://localhost:3001/tasks';
 

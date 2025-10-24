@@ -1,6 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { Tasks } from '../services/tasks';
+import { TasksService } from '../services/tasks';
 
 @Component({
   selector: 'app-form',
@@ -8,11 +8,11 @@ import { Tasks } from '../services/tasks';
   imports: [FormsModule],
 })
 export class Form {
-  tasks = inject(Tasks);
+  tasksService = inject(TasksService);
   value = '';
 
   onSubmit() {
-    this.tasks.add(this.value);
+    this.tasksService.add(this.value);
     this.value = '';
   }
 }

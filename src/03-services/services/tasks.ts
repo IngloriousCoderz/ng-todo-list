@@ -2,7 +2,7 @@ import { Injectable, signal } from '@angular/core';
 import { Task } from '../task';
 
 @Injectable({ providedIn: 'root' })
-export class Tasks {
+export class TasksService {
   tasks = signal<Task[]>([
     { id: 1, text: 'Learn Angular', completed: true },
     { id: 2, text: 'Pass job interview', completed: false },

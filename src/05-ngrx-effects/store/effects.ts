@@ -2,7 +2,7 @@ import { Injectable, inject } from '@angular/core';
 import { Actions, createEffect, ofType } from '@ngrx/effects';
 import { of } from 'rxjs';
 import { map, catchError, switchMap, concatMap, take } from 'rxjs/operators';
-import { Tasks } from '../services/tasks';
+import { TasksService } from '../services/tasks';
 import * as TasksActions from './actions';
 import { selectAllTasks } from './selectors';
 import { Store } from '@ngrx/store';
@@ -11,7 +11,7 @@ import { Store } from '@ngrx/store';
 export class TasksEffects {
   private actions$ = inject(Actions);
   private store = inject(Store);
-  private tasksService = inject(Tasks);
+  private tasksService = inject(TasksService);
 
   loadTasks$ = createEffect(() =>
     this.actions$.pipe(

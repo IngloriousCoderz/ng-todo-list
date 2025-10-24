@@ -1,5 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { Tasks } from '../services/tasks';
+import { TasksService } from '../services/tasks';
 
 @Component({
   selector: 'app-list',
@@ -7,13 +7,14 @@ import { Tasks } from '../services/tasks';
   styleUrl: './list.css',
 })
 export class List {
-  tasks = inject(Tasks);
+  tasksService = inject(TasksService);
+  tasks = this.tasksService.tasks;
 
   onToggleClick(id: number) {
-    this.tasks.toggle(id);
+    this.tasksService.toggle(id);
   }
 
   onDeleteClick(id: number) {
-    this.tasks.delete(id);
+    this.tasksService.delete(id);
   }
 }
