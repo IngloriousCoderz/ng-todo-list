@@ -1,0 +1,16 @@
+<form (submit)="onSubmit()">
+  <input name="text" placeholder="What next?" autofocus [(ngModel)]="value" />
+  <button>Add</button>
+</form>
+
+<ul>
+  @for (task of tasks(); track task.id) {
+  <li>
+    <span [class]="{ completed: task.completed }" (click)="onToggleClick(task.id)"
+      >{{ task.text }}
+    </span>
+    &nbsp;
+    <button (click)="onDeleteClick(task.id)">x</button>
+  </li>
+  }
+</ul>

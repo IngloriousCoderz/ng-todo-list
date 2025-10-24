@@ -1,0 +1,11 @@
+<ul>
+  @for (task of tasks.tasks(); track task.id) {
+  <li>
+    <span [class]="{ completed: task.completed }" (click)="onToggleClick(task.id)"
+      >{{ task.text }}
+    </span>
+    &nbsp;
+    <button (click)="onDeleteClick(task.id)">x</button>
+  </li>
+  }
+</ul>
