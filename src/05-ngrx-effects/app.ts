@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
-import { Form } from './form/form';
-import { List } from './list/list';
+import { Form } from './components/form/form.component';
+import { List } from './components/list/list.component';
 
 @Component({
   selector: 'app-root',

@@ -1,7 +1,7 @@
 import { Component, signal } from '@angular/core';
-import { Form } from './form/form';
-import { List } from './list/list';
-import { Task } from './task';
+import { Form } from './components/form/form.component';
+import { List } from './components/list/list.component';
+import { Task } from './models/task.model';
 
 @Component({
   selector: 'app-root',

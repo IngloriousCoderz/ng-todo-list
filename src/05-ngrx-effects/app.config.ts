@@ -5,10 +5,10 @@ import {
   provideZonelessChangeDetection,
 } from '@angular/core';
 import { provideStore } from '@ngrx/store';
-import { tasksReducer } from './store/reducer';
+import { tasksReducer } from './store/tasks.reducer';
 import { provideStoreDevtools } from '@ngrx/store-devtools';
 import { provideEffects } from '@ngrx/effects';
-import { TasksEffects } from './store/effects';
+import { TasksEffects } from './store/tasks.effects';
 import { provideHttpClient } from '@angular/common/http';
 
 export const appConfig: ApplicationConfig = {

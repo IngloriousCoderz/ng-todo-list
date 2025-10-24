@@ -5,7 +5,7 @@ import {
   provideZonelessChangeDetection,
 } from '@angular/core';
 import { provideStore } from '@ngrx/store';
-import { tasksReducer } from './store/reducer';
+import { tasksReducer } from './store/tasks.reducer';
 import { provideStoreDevtools } from '@ngrx/store-devtools';
 
 export const appConfig: ApplicationConfig = {

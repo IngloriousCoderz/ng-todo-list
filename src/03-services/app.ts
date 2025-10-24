@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
-import { Form } from './form/form';
-import { List } from './list/list';
-import { TasksService } from './services/tasks';
+import { Form } from './components/form/form.component';
+import { List } from './components/list/list.component';
+import { TasksService } from './services/tasks.service';
 
 @Component({
   selector: 'app-root',
